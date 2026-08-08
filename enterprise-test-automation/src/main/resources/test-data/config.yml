@@ -1,0 +1,17 @@
+environment:
+  name: production
+  api_endpoint: https://api.example.com
+  database:
+    host: db.example.com
+    port: 5432
+    username: test_user
+    password: test_password
+  logging:
+    level: debug
+    file: /var/log/app.log
+  features:
+    enable_feature_x: true
+    enable_feature_y: false
+  timeout:
+    request: 30
+    connection: 15
